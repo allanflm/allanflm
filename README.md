@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/links/portfolio.png" width="22" align="center" alt="" /> <a href="https://allan-dev-seven.vercel.app">Portfolio</a>
+  <img src="./assets/links/portfolio.png" width="22" align="center" alt="" /> <a href="https://allanflm.github.io/">Portfolio</a>
   &nbsp;&nbsp;&nbsp;
   <img src="./assets/links/linkedin.png" width="22" align="center" alt="" /> <a href="https://www.linkedin.com/in/allanflm">LinkedIn</a>
 </p>
